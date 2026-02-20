@@ -1,0 +1,48 @@
+:root {
+  --color-button-primary-background: var(--color-brand);
+  --color-button-primary-background-hover: #285c55;
+  --color-button-primary-border: var(--color-brand);
+
+  --color-button-secondary-background: #f8f8f8;
+  --color-button-secondary-background-hover: #f1f1f1;
+  --color-button-secondary-border: var(--color-brand);
+}
+
+.button {
+  margin-top: 18px;
+  padding: 14px 18px;
+
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+
+  font-size: 0.875rem;
+
+  transition: background 0.2s ease;
+
+  &:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+  }
+
+  &.primary {
+    background: var(--color-button-primary-background);
+    color: white;
+    border: 1px solid var(--color-button-primary-border);
+
+    &:hover {
+      background: var(--color-button-primary-background-hover);
+    }
+  }
+
+  &.secondary {
+    background: transparent;
+    color: var(--color-text-brand);
+    border: 1px solid var(--color-button-secondary-border);
+
+    &:hover {
+      background: var(--color-button-secondary-background-hover);
+    }
+  }
+}

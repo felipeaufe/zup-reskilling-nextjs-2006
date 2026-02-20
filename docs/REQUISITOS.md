@@ -14,7 +14,7 @@
 [ ] Página Perfil do Usuário
 
 - Conteúdo personalizado (CSR)
-- Simule autenticação level (Ex: estado local).
+- Simule autenticação leve (Ex: estado local).
 - Permitir edição simples de dados do usuário.
 
 [ ] API Routes

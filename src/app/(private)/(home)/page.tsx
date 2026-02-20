@@ -1,13 +1,19 @@
 'use client';
 
+import { Button } from '@/components';
 import { authLogout } from '@/core/auth';
+import { useSession } from '@/core/auth/hook/use-session';
 
 export default function Dashboard() {
+  const { user } = useSession();
+
   return (
     <div>
-      <p>Dashboard Page</p>
+      <p>Bem vindo {user?.name}</p>
 
-      <button onClick={() => authLogout()}>Logout</button>
+      <Button variant="secondary" onClick={() => authLogout()}>
+        Logout
+      </Button>
     </div>
   );
 }

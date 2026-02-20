@@ -3,10 +3,16 @@
 import { redirect } from 'next/navigation';
 import type { SessionUser } from './lib/session-user';
 
-export const authLogin = async () => {
+export const authLogin = async ({
+  email,
+  password,
+}: {
+  email: string;
+  password: string;
+}) => {
   const response = await fetch('/api/auth/login', {
     method: 'POST',
-    body: JSON.stringify({ email: 'teste@zup.com', password: '123456' }),
+    body: JSON.stringify({ email, password }),
   });
 
   console.log('Login response:', response);

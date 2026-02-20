@@ -5,14 +5,14 @@ import { NextResponse } from 'next/server';
 const MOCK_USER = {
   id: '1',
   name: 'Felipe Augusto',
-  email: 'admin@admin.com',
+  email: 'felipe.feitosa@zup.com',
 };
 
 export async function POST(req: Request) {
   const { email, password } = await req.json();
 
   // Mock simples
-  if (email === 'teste@zup.com' && password === '123456') {
+  if (email === 'felipe.feitosa@zup.com' && password === '123456') {
     const response = NextResponse.json({ ok: true, user: MOCK_USER });
     const session = createSession(MOCK_USER);
 

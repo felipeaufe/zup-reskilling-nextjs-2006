@@ -1,0 +1,17 @@
+:root {
+  --color-focus-border: var(--color-brand);
+  --color-border: #e6edf3;
+}
+
+.input {
+  margin-top: 6px;
+  padding: 14px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  font-size: 14px;
+
+  &:focus {
+    outline: none;
+    border-color: var(--color-focus-border);
+  }
+}
