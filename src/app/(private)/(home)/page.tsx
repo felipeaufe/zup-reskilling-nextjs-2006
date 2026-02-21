@@ -1,19 +1,19 @@
-'use client';
+import styles from './home.module.css';
 
-import { Button } from '@/components';
-import { authLogout } from '@/core/auth';
-import { useSession } from '@/core/auth/hook/use-session';
+import { getAllCoffees } from '@/database/coffee';
+import { ItemList } from '@/components/home/item-list';
 
-export default function Dashboard() {
-  const { user } = useSession();
+export default async function Dashboard() {
+  const coffees = getAllCoffees();
 
   return (
-    <div>
-      <p>Bem vindo {user?.name}</p>
+    <main className="container">
+      <div className={styles.title}>
+        <h2>Cafés - Nossos menu principal</h2>
+        <p>Escolha seu favorito e aproveite o melhor café da cidade.</p>
+      </div>
 
-      <Button variant="secondary" onClick={() => authLogout()}>
-        Logout
-      </Button>
-    </div>
+      <ItemList coffees={coffees} />
+    </main>
   );
 }

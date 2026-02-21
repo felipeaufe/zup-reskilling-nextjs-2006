@@ -9,9 +9,7 @@
 }
 
 .button {
-  margin-top: 18px;
   padding: 14px 18px;
-
   border: none;
   border-radius: 6px;
   font-weight: 600;
@@ -43,6 +41,17 @@
 
     &:hover {
       background: var(--color-button-secondary-background-hover);
+    }
+  }
+
+  &.tertiary {
+    background: white;
+    color: var(--color-base);
+    border: 1px solid white;
+    box-shadow: 0 2px 4px rgba(0, 0, 5, 0.1);
+
+    &:hover {
+      background: white;
     }
   }
 }

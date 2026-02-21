@@ -1,0 +1,10 @@
+.title {
+  margin-bottom: 48px;
+
+  h2 {
+    margin-bottom: 12px;
+  }
+  p {
+    font-size: 18px;
+  }
+}

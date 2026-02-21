@@ -1,7 +1,14 @@
+import { Header } from '@/components/header';
+
 export default async function PrivateLayout({
   children,
 }: {
   readonly children: React.ReactNode;
 }) {
-  return <>{children}</>;
+  return (
+    <>
+      <Header />
+      {children}
+    </>
+  );
 }
