@@ -49,13 +49,13 @@ h2 {
 .container {
   max-width: 980px;
   margin: 0 auto;
-  padding: 16px;
+  padding: 0 16px 48px;
 }
 
 @media (max-width: 979px) {
   .container {
     max-width: 672px;
-    padding: 24px;
+    padding: 0 24px 48px;
     margin: 0 auto;
   }
 }
@@ -63,7 +63,7 @@ h2 {
 @media (max-width: 671px) {
   .container {
     max-width: 348px;
-    padding: 24px;
+    padding: 0 24px 48px;
     margin: 0 auto;
   }
 }

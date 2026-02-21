@@ -15,7 +15,7 @@ export const Header = async () => {
         </h1>
 
         <div className={styles.right}>
-          <span>Bem-vindo, {user?.name}</span>
+          <span className={styles.welcomeMessage}>Bem-vindo, {user?.name}</span>
 
           <button className={styles.button}>
             <User />
