@@ -11,8 +11,8 @@ export const ItemList = ({ coffees }: ItemListProps) => {
     <ul className={styles.list}>
       {coffees.map((coffee) => (
         <ItemCard
-          id={coffee.id}
           key={coffee.id}
+          slug={coffee.slug}
           name={coffee.nome}
           category={coffee.categoria}
           image={coffee.linkImagem}

@@ -15,7 +15,7 @@ export const Hero = ({ item }: HeroProps) => {
       />
 
       <div className={styles.contentInfo}>
-        <p className={styles.name}>{item.nome}</p>
+        <h1 className={styles.name}>{item.nome}</h1>
 
         <div className={styles.category}>
           <span>{item.categoria}</span>

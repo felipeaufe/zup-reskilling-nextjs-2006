@@ -1,13 +1,8 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { getSession } from '..';
-
-export type SessionUser = {
-  id: string;
-  name: string;
-  email: string;
-};
+import { getClientSession } from '..';
+import type { SessionUser } from '../lib/session-user';
 
 type UseSessionReturn = {
   user: SessionUser | null;
@@ -23,7 +18,7 @@ export function useSession(): UseSessionReturn {
   useEffect(() => {
     async function fetchSession() {
       try {
-        const user = await getSession();
+        const user = await getClientSession();
 
         setUser(user);
       } catch (error) {

@@ -1,18 +1,18 @@
-import { getCoffeeById } from '@/database/coffee';
+import { getCoffeeBySlug } from '@/database/coffee';
 import { Highlight } from '@/components/product/highlight';
 import { Thermometer, Zap } from 'lucide-react';
 import { Hero } from '@/components/product/hero';
 import Breadcrumb from '@/components/breadcrumb';
 
 type Props = {
-  readonly params: {
-    readonly id: string;
-  };
+  readonly params: Promise<{
+    readonly slug: string;
+  }>;
 };
 
 export default async function Product({ params }: Readonly<Props>) {
-  const { id } = params;
-  const item = getCoffeeById(id);
+  const { slug } = await params;
+  const item = getCoffeeBySlug(slug);
 
   if (!item) {
     return <div>Product not found</div>;

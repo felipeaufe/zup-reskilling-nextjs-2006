@@ -10,12 +10,12 @@ export const CoffeeIcon = () => {
       fill="#000000"
       style={{ width: '40px', height: '40px' }}
     >
-      <g id="SVGRepo_bgCarrier" stroke-width="0" />
+      <g id="SVGRepo_bgCarrier" strokeWidth="0" />
 
       <g
         id="SVGRepo_tracerCarrier"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeLinecap="round"
+        strokeLinejoin="round"
       />
 
       <g id="SVGRepo_iconCarrier">
@@ -29,7 +29,7 @@ export const CoffeeIcon = () => {
         </defs>
         <g id="g10" transform="matrix(1.25,0,0,-1.25,0,47.5)">
           <g id="g12">
-            <g clip-path="url(#clipPath16)" id="g14">
+            <g clipPath="url(#clipPath16)" id="g14">
               <g id="g20" transform="translate(37,11)">
                 <path
                   d="m 0,0 c 0,-5.522 -8.059,-10 -18,-10 -9.941,0 -18,4.478 -18,10 0,5.522 8.059,10 18,10 C -8.059,10 0,5.522 0,0"
@@ -81,7 +81,7 @@ export const CoffeeIcon = () => {
             </g>
           </g>
           <g id="g36">
-            <g clip-path="url(#clipPath40)" id="g38">
+            <g clipPath="url(#clipPath40)" id="g38">
               <g id="g44" transform="translate(34,24)">
                 <path
                   d="m 0,0 c 0,-3.866 -6.716,-7 -15,-7 -8.284,0 -15,3.134 -15,7 0,3.866 6.716,7 15,7 C -6.716,7 0,3.866 0,0"

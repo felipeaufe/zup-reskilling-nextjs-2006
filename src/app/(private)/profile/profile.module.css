@@ -1,0 +1,28 @@
+:root {
+  --color-category-icon: #e59d44;
+  --color-category-title-border: #e59d44;
+
+  --shadow-card: 0px 4px 22px rgba(0, 0, 0, 0.1);
+}
+
+.title {
+  h1 {
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--color-text-brand-dark);
+    margin-bottom: 0.5rem;
+
+    @media (max-width: 979px) {
+      font-size: 1.8rem;
+    }
+
+    @media (max-width: 671px) {
+      font-size: 1.375rem;
+    }
+  }
+
+  p {
+    font-size: 1rem;
+    margin-bottom: 24px;
+  }
+}

@@ -1,0 +1,57 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.card {
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+
+  box-shadow: var(--shadow-card);
+  padding: 24px;
+
+  @media (max-width: 671px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.card h2 {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: var(--color-text-brand-dark);
+  margin-bottom: 1.5rem;
+  gap: 8px;
+  display: flex;
+
+  @media (max-width: 671px) {
+    font-size: 1.25rem;
+  }
+
+  svg {
+    color: var(--color-category-icon);
+  }
+
+  span {
+    margin-left: 8px;
+    border-bottom: 2px solid var(--color-category-title-border);
+    padding-bottom: 2px;
+  }
+}
+
+.twoColumns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+
+  @media (max-width: 671px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}

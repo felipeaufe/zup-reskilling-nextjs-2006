@@ -40,7 +40,7 @@ export const authLogout = async () => {
   });
 };
 
-export const getSession = async () => {
+export const getClientSession = async () => {
   const res = await fetch('/api/auth/session');
 
   if (!res.ok) {

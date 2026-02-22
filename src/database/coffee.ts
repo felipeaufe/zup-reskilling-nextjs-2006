@@ -2,6 +2,7 @@ import 'server-only';
 
 export type Coffee = {
   id: string;
+  slug: string;
   nome: string;
   descricao: string;
   preco: number;
@@ -18,13 +19,14 @@ export function getAllCoffees(): Coffee[] {
   return coffees;
 }
 
-export function getCoffeeById(id: string): Coffee | undefined {
-  return coffees.find((c) => c.id === id);
+export function getCoffeeBySlug(slug: string): Coffee | undefined {
+  return coffees.find((item) => item.slug === slug);
 }
 
 const coffees: Coffee[] = [
   {
     id: 'coffee-001',
+    slug: 'espresso-classico',
     nome: 'Espresso Clássico',
     descricao:
       'Café intenso e encorpado, extraído na pressão ideal para realçar notas de chocolate amargo e caramelo.',
@@ -39,6 +41,7 @@ const coffees: Coffee[] = [
   },
   {
     id: 'coffee-002',
+    slug: 'cappuccino-cremoso',
     nome: 'Cappuccino Cremoso',
     descricao:
       'Espresso com leite vaporizado e uma camada generosa de espuma cremosa, finalizado com chocolate em pó.',
@@ -53,6 +56,7 @@ const coffees: Coffee[] = [
   },
   {
     id: 'coffee-003',
+    slug: 'latte-baunilha',
     nome: 'Latte Baunilha',
     descricao:
       'Espresso suave com leite vaporizado e toque delicado de xarope natural de baunilha.',
@@ -67,6 +71,7 @@ const coffees: Coffee[] = [
   },
   {
     id: 'coffee-004',
+    slug: 'mocha-artesanal',
     nome: 'Mocha Artesanal',
     descricao:
       'Combinação equilibrada de espresso, leite vaporizado e chocolate meio amargo derretido.',
@@ -82,6 +87,7 @@ const coffees: Coffee[] = [
   },
   {
     id: 'coffee-005',
+    slug: 'affogato-italiano',
     nome: 'Affogato Italiano',
     descricao:
       'Uma bola de sorvete de creme coberta com espresso quente recém extraído.',
@@ -96,6 +102,7 @@ const coffees: Coffee[] = [
   },
   {
     id: 'coffee-006',
+    slug: 'macchiato-caramelo',
     nome: 'Macchiato Caramelo',
     descricao:
       'Espresso marcado com espuma de leite e finalizado com calda de caramelo artesanal.',

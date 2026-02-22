@@ -2,7 +2,7 @@ import Link from 'next/link';
 import styles from './item-card.module.css';
 
 interface ItemCardProps extends React.HTMLAttributes<HTMLDivElement> {
-  id: string;
+  slug: string;
   name: string;
   category: string;
   image: string;
@@ -11,7 +11,7 @@ interface ItemCardProps extends React.HTMLAttributes<HTMLDivElement> {
 }
 
 export const ItemCard = ({
-  id,
+  slug,
   name,
   category,
   image,
@@ -20,7 +20,7 @@ export const ItemCard = ({
 }: ItemCardProps) => {
   return (
     <li className={styles.card}>
-      <Link href={`/product/${id}`} passHref>
+      <Link href={`/product/${slug}`} passHref>
         <img className={styles.image} src={image} alt={name} />
 
         <div className={styles.content}>
