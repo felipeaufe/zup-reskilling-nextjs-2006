@@ -1,4 +1,4 @@
-import { getCoffeeBySlug } from '@/database/coffee';
+import { getCoffeeBySlug, getAllCoffees } from '@/database/coffee';
 import { Highlight } from '@/components/product/highlight';
 import { Thermometer, Zap } from 'lucide-react';
 import { Hero } from '@/components/product/hero';
@@ -9,6 +9,18 @@ type Props = {
     readonly slug: string;
   }>;
 };
+
+// revalida a cada 60 segundos
+export const revalidate = 60;
+
+// Gera todas as páginas de produtos no build time
+export async function generateStaticParams() {
+  const coffees = getAllCoffees();
+
+  return coffees.map((coffee) => ({
+    slug: coffee.slug,
+  }));
+}
 
 export default async function Product({ params }: Readonly<Props>) {
   const { slug } = await params;

@@ -1,3 +1,5 @@
+'use client';
+
 import { ProfileForm } from '@/components/prfile/form';
 import styles from './profile.module.css';
 import Breadcrumb from '@/components/breadcrumb';
