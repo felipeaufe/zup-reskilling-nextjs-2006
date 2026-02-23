@@ -1,4 +1,4 @@
-import type { SessionUser } from '../core/auth/lib/session-user';
+import type { SessionUser } from '../core/auth/lib/session-user.type';
 
 // Usuário mock compartilhado para rotas de auth
 export const MOCK_USER: SessionUser = {

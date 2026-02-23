@@ -4,7 +4,7 @@ import styles from './form.module.css';
 
 import { Button, Input } from '@/components';
 import { useSession } from '@/core/auth/hook/use-session';
-import type { SessionUser } from '@/core/auth/lib/session-user';
+import type { SessionUser } from '@/core/auth/lib/session-user.type';
 import { User, Lock } from 'lucide-react';
 import { redirect } from 'next/navigation';
 

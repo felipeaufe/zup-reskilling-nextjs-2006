@@ -82,6 +82,8 @@ const eslintConfig = [
       '**/*.cjs',
       '**/*.mjs',
       '**/*.d.ts',
+      '**/*.spec.*',
+      '**/*.test.*',
     ],
   },
 ];

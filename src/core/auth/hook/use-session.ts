@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import { getClientSession } from '..';
-import type { SessionUser } from '../lib/session-user';
+import type { SessionUser } from '../lib/session-user.type';
 
 type UseSessionReturn = {
   user: SessionUser | null;

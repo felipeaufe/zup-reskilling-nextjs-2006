@@ -1,7 +1,7 @@
 import 'server-only';
 
 import { cookies } from 'next/headers';
-import type { SessionUser } from './session-user';
+import type { SessionUser } from './session-user.type';
 
 export function createSession(user: SessionUser) {
   const encoded = Buffer.from(JSON.stringify(user)).toString('base64');

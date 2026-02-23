@@ -1,7 +1,7 @@
 import { MOCK_USER } from '@/mocks/mock-user';
 import { createSession } from '@/core/auth/lib/session';
 import { NextResponse } from 'next/server';
-import type { SessionUser } from '@/core/auth/lib/session-user';
+import type { SessionUser } from '@/core/auth/lib/session-user.type';
 
 export async function PUT(req: Request) {
   const updates = (await req.json()) as Partial<SessionUser>;

@@ -1,7 +1,7 @@
 'only client';
 
 import { redirect } from 'next/navigation';
-import type { SessionUser } from './lib/session-user';
+import type { SessionUser } from './lib/session-user.type';
 
 export const authLogin = async ({
   email,
@@ -14,8 +14,6 @@ export const authLogin = async ({
     method: 'POST',
     body: JSON.stringify({ email, password }),
   });
-
-  console.log('Login response:', response);
 
   if (!response.ok) {
     throw new Error(response.statusText);
